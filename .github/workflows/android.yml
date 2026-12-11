@@ -3,11 +3,14 @@ name: Build Android APK
 on:
   workflow_dispatch:
   push:
-    branches:
-      - main
+    branches: [main]
+    tags: ["v*"]
+permissions:
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 30
 
     steps:
       - name: Checkout
@@ -31,7 +34,7 @@ jobs:
 
       - name: Install Capacitor
         run: |
-          npm install @capacitor/core @capacitor/cli @capacitor/android
+          npm install @capacitor/core@9.1.1 @capacitor/cli@8.6.3 @capacitor/android@9.1.1
 
       - name: Configure Capacitor
         run: |
@@ -60,3 +63,4 @@ jobs:
         with:
           name: ALI-MUIZ-1.7-APK
           path: android/app/build/outputs/apk/debug/app-debug.apk
+          retention-days: 30

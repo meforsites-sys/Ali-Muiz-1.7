@@ -1,0 +1,25 @@
+{
+  "name": "ali-muiz-1.7",
+  "version": "1.0.0",
+  "description": "## هذه النسخة مبنية مباشرة على الإصدار 0.5 لم تتم إعادة بناء المشروع من الصفر. تم الاحتفاظ بواجهة الإصدار 0.5 وفهرس الوحدات والدروس ونصوص صفحات كتاب النشاط، ثم تطوير قسم التمارين.",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/meforsites-sys/Ali-Muiz-1.7.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/meforsites-sys/Ali-Muiz-1.7/issues"
+  },
+  "homepage": "https://github.com/meforsites-sys/Ali-Muiz-1.7#readme",
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/cli": "^8.6.3",
+    "@capacitor/core": "^9.1.1"
+  }
+}

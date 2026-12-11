@@ -99,3 +99,8 @@
 - إصلاح تحميل بيانات حلول مسرحية As You Like It في الواجهة.
 - تحديث شارة الإصدار وملاحظة الصفحة الرئيسية.
 - راجع `FINAL_QA_REPORT_1.7_AR.md` لنتائج الفحوصات وحدود الاعتماد الأكاديمي.
+
+## بناء APK (GitHub Actions)
+- يوجد workflow جاهز `.github/workflows/android.yml` (Capacitor) يبني `app-debug.apk` عند كل push إلى `main` ويرفعه كـ Artifact باسم `ALI-MUIZ-1.7-APK`.
+- التشغيل اليدوي: تبويب Actions ← Build Android APK ← Run workflow.
+- `preview.html` نسخة معاينة بملف واحد للاطّلاع دون تثبيت.
